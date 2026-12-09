@@ -1,0 +1,19 @@
+# RenderPress MCP server
+
+Give an AI agent a real browser: `get_markdown` reads any public web page as Markdown (JavaScript runs), `screenshot` returns a JPEG of it.
+
+Get a free key (100 requests/month): `curl -X POST https://renderpress.dev/signup`
+
+**Remote (nothing to install)**
+
+```sh
+claude mcp add --transport http renderpress https://renderpress.dev/mcp --header "x-api-key: YOUR_KEY"
+```
+
+**Local stdio (Node 18+)**
+
+```json
+{"mcpServers":{"renderpress":{"command":"npx","args":["-y","github:renderpress/mcp"],"env":{"RENDERPRESS_KEY":"YOUR_KEY"}}}}
+```
+
+The stdio package only forwards messages to the hosted server; the URLs you ask for are fetched by renderpress.dev. [Privacy](https://renderpress.dev/privacy) · [Plans](https://renderpress.dev/pricing) · [Docs](https://renderpress.dev/mcp-server)
