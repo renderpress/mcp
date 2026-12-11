@@ -1,0 +1,23 @@
+{
+  "name": "renderpress",
+  "version": "1.0.1",
+  "description": "Read any public web page as Markdown or screenshot it, in a real browser. Needs a free key in RENDERPRESS_KEY.",
+  "author": {
+    "name": "RenderPress",
+    "url": "https://renderpress.dev"
+  },
+  "homepage": "https://renderpress.dev/mcp-server",
+  "repository": "https://github.com/renderpress/mcp",
+  "license": "MIT",
+  "mcpServers": {
+    "renderpress": {
+      "type": "http",
+      "url": "https://renderpress.dev/mcp",
+      "headers": {
+        "x-api-key": "${RENDERPRESS_KEY}"
+      }
+    }
+  },
+  "privacyPolicyUrl": "https://renderpress.dev/privacy",
+  "icon": "./.claude-plugin/icon.png"
+}

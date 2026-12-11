@@ -10,6 +10,19 @@ Get a free key (100 requests/month): `curl -X POST https://renderpress.dev/signu
 claude mcp add --transport http renderpress https://renderpress.dev/mcp --header "x-api-key: YOUR_KEY"
 ```
 
+**Claude Code plugin** (set `RENDERPRESS_KEY` in your environment first)
+
+```
+/plugin marketplace add renderpress/mcp
+/plugin install renderpress@renderpress
+```
+
+**Gemini CLI extension** (asks for your key on install)
+
+```sh
+gemini extensions install https://github.com/renderpress/mcp
+```
+
 **Local stdio (Node 18+)**
 
 ```json

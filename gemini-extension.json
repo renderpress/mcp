@@ -1,0 +1,14 @@
+{
+  "name": "renderpress",
+  "version": "1.0.1",
+  "description": "Read any public web page as Markdown or screenshot it, in a real browser.",
+  "mcpServers": {
+    "renderpress": {
+      "command": "node",
+      "args": ["${extensionPath}${/}index.js"]
+    }
+  },
+  "settings": [
+    {"name": "RenderPress API key", "description": "Free key: curl -X POST https://renderpress.dev/signup", "envVar": "RENDERPRESS_KEY", "sensitive": true}
+  ]
+}

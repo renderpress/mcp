@@ -1,0 +1,15 @@
+{
+  "name": "renderpress",
+  "owner": {
+    "name": "RenderPress",
+    "url": "https://renderpress.dev"
+  },
+  "plugins": [
+    {
+      "name": "renderpress",
+      "source": "./",
+      "description": "Web page to Markdown and screenshots over MCP"
+    }
+  ],
+  "description": "RenderPress web tools for AI agents"
+}
