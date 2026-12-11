@@ -26,7 +26,7 @@ gemini extensions install https://github.com/renderpress/mcp
 **Local stdio (Node 18+)**
 
 ```json
-{"mcpServers":{"renderpress":{"command":"npx","args":["-y","github:renderpress/mcp"],"env":{"RENDERPRESS_KEY":"YOUR_KEY"}}}}
+{"mcpServers":{"renderpress":{"command":"npx","args":["-y","renderpress-mcp"],"env":{"RENDERPRESS_KEY":"YOUR_KEY"}}}}
 ```
 
 The stdio package only forwards messages to the hosted server; the URLs you ask for are fetched by renderpress.dev. [Privacy](https://renderpress.dev/privacy) · [Plans](https://renderpress.dev/pricing) · [Docs](https://renderpress.dev/mcp-server)
