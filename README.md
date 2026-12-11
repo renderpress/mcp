@@ -2,7 +2,9 @@
 
 Give an AI agent a real browser: `get_markdown` reads any public web page as Markdown (JavaScript runs), `screenshot` returns a JPEG of it.
 
-Get a free key (100 requests/month): `curl -X POST https://renderpress.dev/signup`
+**Try it with no signup:** the first 10 calls to the remote server need no key (`claude mcp add --transport http renderpress https://renderpress.dev/mcp`).
+
+Then get a free key (100 requests/month): `curl -X POST https://renderpress.dev/signup`
 
 **Remote (nothing to install)**
 
